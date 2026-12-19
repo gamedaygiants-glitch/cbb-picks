@@ -20,6 +20,7 @@ Every pick is committed here before tipoff, so the commit time proves when it wa
 | pick | Side and line, e.g. "Alabama A&M +13.5" |
 | line, price | The DraftKings line and price when the pick was flagged |
 | tier | A or B on spreads; "paper" for totals (tracked, not bet) |
+| news_check | "required" when the pick is far from the market and needs an injury and lineup Clear before it counts |
 | book | Where the line came from (DraftKings via ESPN) |
 | flagged_at_utc | When the pick was flagged |
 | model | Model version |
