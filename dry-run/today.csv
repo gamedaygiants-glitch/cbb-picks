@@ -1,7 +1,5 @@
 date,tip_utc,matchup,market,pick,line,price,tier,news_check,book,flagged_at_utc,model
-2026-12-19,2026-12-19T18:00Z,Tennessee Tech at The Citadel,spread,The Citadel +14.5,14.5,-109.0,A,required,DraftKings,2026-12-19T14:24:50+00:00,v1.0-agreed
-2026-12-19,2026-12-19T20:00Z,Eastern Illinois at Northern Illinois,total,Over 135.5,135.5,-106.0,paper,standard,DraftKings,2026-12-19T14:24:50+00:00,v1.0-agreed
-2026-12-19,2026-12-19T20:00Z,Georgia Southern at Arkansas State,total,Under 177.5,177.5,-108.0,paper,standard,DraftKings,2026-12-19T14:24:50+00:00,v1.0-agreed
-2026-12-19,2026-12-19T20:30Z,Towson vs George Mason,spread,Towson +5.5,5.5,-104.0,B,standard,DraftKings,2026-12-19T14:24:50+00:00,v1.0-agreed
-2026-12-19,2026-12-19T21:30Z,Virginia Tech vs UCF,total,Over 152.5,152.5,-107.0,paper,standard,DraftKings,2026-12-19T14:56:55+00:00,v1.0-agreed
-2026-12-19,2026-12-19T20:00Z,VCU vs Mississippi State,total,Under 148.5,148.5,-105.0,paper,standard,DraftKings,2026-12-19T19:53:13+00:00,v1.0-agreed
+2026-12-20,2026-12-20T18:00Z,Delaware at Bryant,spread,Delaware -2.5,-2.5,-107.0,B,standard,DraftKings,2026-12-20T13:48:32+00:00,v1.0-agreed
+2026-12-20,2026-12-20T21:00Z,Bethune-Cookman at North Texas,spread,Bethune-Cookman +11.5,11.5,-112.0,B,required,DraftKings,2026-12-20T13:48:32+00:00,v1.0-agreed
+2026-12-20,2026-12-21T00:00Z,Omaha vs Kent State,spread,Omaha +9.5,9.5,-106.0,B,standard,DraftKings,2026-12-20T13:48:32+00:00,v1.0-agreed
+2026-12-20,2026-12-21T03:00Z,UC Irvine at Hawai'i,spread,UC Irvine -1.5,-1.5,-103.0,B,standard,DraftKings,2026-12-20T13:48:32+00:00,v1.0-agreed
