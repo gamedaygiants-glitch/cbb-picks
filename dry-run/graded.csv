@@ -5,7 +5,14 @@ date,tip_utc,matchup,market,pick,line,price,tier,news_check,close_line,clv,final
 2026-12-19,2026-12-19T20:30Z,Towson vs George Mason,spread,Towson +5.5,5.5,-104.0,B,standard,5.5,0.0,56-66,L,-1.0,v1.0-agreed
 2026-12-19,2026-12-19T21:30Z,Virginia Tech vs UCF,total,Over 152.5,152.5,-107.0,paper,standard,152.5,0.0,69-68,L,-1.0,v1.0-agreed
 2026-12-19,2026-12-19T20:00Z,VCU vs Mississippi State,total,Under 148.5,148.5,-105.0,paper,standard,146.5,2.0,86-90,L,-1.0,v1.0-agreed
-2026-12-20,2026-12-20T18:00Z,Delaware at Bryant,spread,Delaware -2.5,-2.5,-107.0,B,standard,-1.5,-1.0,,,,v1.0-agreed
-2026-12-20,2026-12-20T21:00Z,Bethune-Cookman at North Texas,spread,Bethune-Cookman +11.5,11.5,-112.0,B,required,10.5,1.0,,,,v1.0-agreed
-2026-12-20,2026-12-21T00:00Z,Omaha vs Kent State,spread,Omaha +9.5,9.5,-106.0,B,standard,9.5,0.0,,,,v1.0-agreed
-2026-12-20,2026-12-21T03:00Z,UC Irvine at Hawai'i,spread,UC Irvine -1.5,-1.5,-103.0,B,standard,-1.5,0.0,,,,v1.0-agreed
+2026-12-20,2026-12-20T18:00Z,Delaware at Bryant,spread,Delaware -2.5,-2.5,-107.0,B,standard,-1.5,-1.0,94-99,L,-1.0,v1.0-agreed
+2026-12-20,2026-12-20T21:00Z,Bethune-Cookman at North Texas,spread,Bethune-Cookman +11.5,11.5,-112.0,B,required,9.5,2.0,66-62,W,0.893,v1.0-agreed
+2026-12-20,2026-12-21T00:00Z,Omaha vs Kent State,spread,Omaha +9.5,9.5,-106.0,B,standard,9.5,0.0,56-63,W,0.943,v1.0-agreed
+2026-12-20,2026-12-21T03:00Z,UC Irvine at Hawai'i,spread,UC Irvine -1.5,-1.5,-103.0,B,standard,1.5,-3.0,72-70,W,0.971,v1.0-agreed
+2026-12-21,2026-12-21T18:00Z,South Carolina Upstate at Miami,total,Under 151.5,151.5,-109.0,paper,standard,151.5,0.0,69-97,L,-1.0,v1.0-agreed
+2026-12-21,2026-12-21T20:00Z,UIC at Missouri State,spread,Missouri State +8.5,8.5,-104.0,B,standard,8.5,0.0,,,,v1.0-agreed
+2026-12-21,2026-12-22T00:00Z,Bradley at Northern Iowa,spread,Northern Iowa -4.5,-4.5,-109.0,B,standard,-4.5,0.0,,,,v1.0-agreed
+2026-12-21,2026-12-22T00:00Z,Loyola Maryland at High Point,total,Under 148.5,148.5,-109.0,paper,standard,147.5,1.0,,,,v1.0-agreed
+2026-12-21,2026-12-21T20:00Z,Eastern Kentucky at Air Force,total,Under 171.5,171.5,-113.0,paper,standard,167.5,4.0,,,,v1.0-agreed
+2026-12-21,2026-12-22T00:00Z,West Florida at North Alabama,spread,North Alabama -3.5,-3.5,-104.0,B,standard,-4.5,1.0,,,,v1.0-agreed
+2026-12-21,2026-12-22T00:00Z,Jacksonville State at Wichita State,spread,Wichita State -15.5,-15.5,-102.0,B,standard,-16.5,1.0,,,,v1.0-agreed
