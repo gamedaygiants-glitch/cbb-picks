@@ -16,3 +16,5 @@ date,tip_utc,matchup,market,pick,line,price,tier,news_check,book,flagged_at_utc,
 2026-12-21,2026-12-21T20:00Z,Eastern Kentucky at Air Force,total,Under 171.5,171.5,-113.0,paper,standard,DraftKings,2026-12-21T19:48:11+00:00,v1.0-agreed
 2026-12-21,2026-12-22T00:00Z,West Florida at North Alabama,spread,North Alabama -3.5,-3.5,-104.0,B,standard,DraftKings,2026-12-21T19:48:11+00:00,v1.0-agreed
 2026-12-21,2026-12-22T00:00Z,Jacksonville State at Wichita State,spread,Wichita State -15.5,-15.5,-102.0,B,standard,DraftKings,2026-12-21T19:48:11+00:00,v1.0-agreed
+2026-12-22,2026-12-22T20:00Z,Jackson State at Louisiana Tech,spread,Jackson State +13.5,13.5,-106.0,B,standard,DraftKings,2026-12-22T13:48:15+00:00,v1.0-agreed
+2026-12-22,2026-12-22T23:30Z,Providence at Villanova,total,Under 145.5,145.5,-113.0,paper,standard,DraftKings,2026-12-22T13:48:15+00:00,v1.0-agreed

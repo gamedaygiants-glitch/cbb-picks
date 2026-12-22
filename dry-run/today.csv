@@ -1,8 +1,3 @@
 date,tip_utc,matchup,market,pick,line,price,tier,news_check,book,flagged_at_utc,model
-2026-12-21,2026-12-21T18:00Z,South Carolina Upstate at Miami,total,Under 151.5,151.5,-109.0,paper,standard,Draft Kings,2026-12-21T13:48:27+00:00,v1.0-agreed
-2026-12-21,2026-12-21T20:00Z,UIC at Missouri State,spread,Missouri State +8.5,8.5,-104.0,B,standard,Draft Kings,2026-12-21T13:48:27+00:00,v1.0-agreed
-2026-12-21,2026-12-22T00:00Z,Bradley at Northern Iowa,spread,Northern Iowa -4.5,-4.5,-109.0,B,standard,Draft Kings,2026-12-21T13:48:27+00:00,v1.0-agreed
-2026-12-21,2026-12-22T00:00Z,Loyola Maryland at High Point,total,Under 148.5,148.5,-109.0,paper,standard,Draft Kings,2026-12-21T13:48:27+00:00,v1.0-agreed
-2026-12-21,2026-12-21T20:00Z,Eastern Kentucky at Air Force,total,Under 171.5,171.5,-113.0,paper,standard,DraftKings,2026-12-21T19:48:11+00:00,v1.0-agreed
-2026-12-21,2026-12-22T00:00Z,West Florida at North Alabama,spread,North Alabama -3.5,-3.5,-104.0,B,standard,DraftKings,2026-12-21T19:48:11+00:00,v1.0-agreed
-2026-12-21,2026-12-22T00:00Z,Jacksonville State at Wichita State,spread,Wichita State -15.5,-15.5,-102.0,B,standard,DraftKings,2026-12-21T19:48:11+00:00,v1.0-agreed
+2026-12-22,2026-12-22T20:00Z,Jackson State at Louisiana Tech,spread,Jackson State +13.5,13.5,-106.0,B,standard,DraftKings,2026-12-22T13:48:15+00:00,v1.0-agreed
+2026-12-22,2026-12-22T23:30Z,Providence at Villanova,total,Under 145.5,145.5,-113.0,paper,standard,DraftKings,2026-12-22T13:48:15+00:00,v1.0-agreed
