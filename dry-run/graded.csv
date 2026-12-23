@@ -16,5 +16,10 @@ date,tip_utc,matchup,market,pick,line,price,tier,news_check,close_line,clv,final
 2026-12-21,2026-12-21T20:00Z,Eastern Kentucky at Air Force,total,Under 171.5,171.5,-113.0,paper,standard,167.5,4.0,95-111,L,-1.0,v1.0-agreed
 2026-12-21,2026-12-22T00:00Z,West Florida at North Alabama,spread,North Alabama -3.5,-3.5,-104.0,B,standard,-3.5,0.0,77-87,W,0.962,v1.0-agreed
 2026-12-21,2026-12-22T00:00Z,Jacksonville State at Wichita State,spread,Wichita State -15.5,-15.5,-102.0,B,standard,-14.5,-1.0,80-79,L,-1.0,v1.0-agreed
-2026-12-22,2026-12-22T20:00Z,Jackson State at Louisiana Tech,spread,Jackson State +13.5,13.5,-106.0,B,standard,13.5,0.0,,,,v1.0-agreed
-2026-12-22,2026-12-22T23:30Z,Providence at Villanova,total,Under 145.5,145.5,-113.0,paper,standard,145.5,0.0,,,,v1.0-agreed
+2026-12-22,2026-12-22T20:00Z,Jackson State at Louisiana Tech,spread,Jackson State +13.5,13.5,-106.0,B,standard,13.5,0.0,52-65,W,0.943,v1.0-agreed
+2026-12-22,2026-12-22T23:30Z,Providence at Villanova,total,Under 145.5,145.5,-113.0,paper,standard,144.5,1.0,64-73,W,0.885,v1.0-agreed
+2026-12-22,2026-12-23T00:00Z,UC Santa Barbara at Fresno State,spread,UC Santa Barbara -5.5,-5.5,-106.0,B,standard,-5.5,0.0,56-68,L,-1.0,v1.0-agreed
+2026-12-22,2026-12-23T00:30Z,UC San Diego at San José State,total,Over 150.5,150.5,-108.0,paper,standard,150.5,0.0,67-83,L,-1.0,v1.0-agreed
+2026-12-22,2026-12-23T02:00Z,Evansville at Valparaiso,spread,Evansville +10.5,10.5,-111.0,B,standard,10.5,0.0,75-82,W,0.901,v1.0-agreed
+2026-12-23,2026-12-23T20:00Z,Georgetown at UConn,total,Over 148.5,148.5,-109.0,paper,standard,,,,,,v1.0-agreed
+2026-12-23,2026-12-24T00:00Z,SE Louisiana at Dayton,spread,SE Louisiana +17.5,17.5,-111.0,B,standard,,,,,,v1.0-agreed
