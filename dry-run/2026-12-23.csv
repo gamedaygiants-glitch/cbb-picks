@@ -1,0 +1,3 @@
+date,tip_utc,matchup,market,pick,line,price,tier,news_check,book,flagged_at_utc,model
+2026-12-23,2026-12-23T20:00Z,Georgetown at UConn,total,Over 148.5,148.5,-109.0,paper,standard,Draft Kings,2026-12-23T13:48:13+00:00,v1.0-agreed
+2026-12-23,2026-12-24T00:00Z,SE Louisiana at Dayton,spread,SE Louisiana +17.5,17.5,-111.0,B,standard,Draft Kings,2026-12-23T13:48:13+00:00,v1.0-agreed

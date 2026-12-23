@@ -21,3 +21,5 @@ date,tip_utc,matchup,market,pick,line,price,tier,news_check,book,flagged_at_utc,
 2026-12-22,2026-12-23T00:00Z,UC Santa Barbara at Fresno State,spread,UC Santa Barbara -5.5,-5.5,-106.0,B,standard,Draft Kings,2026-12-22T19:48:15+00:00,v1.0-agreed
 2026-12-22,2026-12-23T00:30Z,UC San Diego at San José State,total,Over 150.5,150.5,-108.0,paper,standard,Draft Kings,2026-12-22T19:48:15+00:00,v1.0-agreed
 2026-12-22,2026-12-23T02:00Z,Evansville at Valparaiso,spread,Evansville +10.5,10.5,-111.0,B,standard,Draft Kings,2026-12-22T19:48:15+00:00,v1.0-agreed
+2026-12-23,2026-12-23T20:00Z,Georgetown at UConn,total,Over 148.5,148.5,-109.0,paper,standard,Draft Kings,2026-12-23T13:48:13+00:00,v1.0-agreed
+2026-12-23,2026-12-24T00:00Z,SE Louisiana at Dayton,spread,SE Louisiana +17.5,17.5,-111.0,B,standard,Draft Kings,2026-12-23T13:48:13+00:00,v1.0-agreed
