@@ -1,0 +1,4 @@
+date,tip_utc,matchup,market,pick,line,price,tier,news_check,book,flagged_at_utc,model
+2026-12-29,2026-12-29T23:30Z,Columbia at UAlbany,spread,Columbia -7.5,-7.5,-106.0,B,standard,DraftKings,2026-12-29T13:48:19+00:00,v1.0-agreed
+2026-12-29,2026-12-30T01:00Z,Alcorn State at Vanderbilt,total,Under 166.5,166.5,-106.0,paper,standard,DraftKings,2026-12-29T13:48:19+00:00,v1.0-agreed
+2026-12-29,2026-12-30T01:00Z,Illinois State at Evansville,spread,Evansville +6.5,6.5,-106.0,B,standard,DraftKings,2026-12-29T13:48:19+00:00,v1.0-agreed
