@@ -24,6 +24,13 @@ date,tip_utc,matchup,market,pick,line,price,tier,news_check,close_line,clv,final
 2026-12-23,2026-12-23T20:00Z,Georgetown at UConn,total,Over 148.5,148.5,-109.0,paper,standard,,,63-87,W,0.917,v1.0-agreed
 2026-12-23,2026-12-24T00:00Z,SE Louisiana at Dayton,spread,SE Louisiana +17.5,17.5,-111.0,B,standard,16.5,1.0,54-71,W,0.901,v1.0-agreed
 2026-12-28,2026-12-29T01:00Z,West Florida at Tarleton State,spread,Tarleton State -7.5,-7.5,-107.0,B,standard,-7.5,0.0,70-77,L,-1.0,v1.0-agreed
-2026-12-29,2026-12-29T23:30Z,Columbia at UAlbany,spread,Columbia -7.5,-7.5,-106.0,B,standard,-6.5,-1.0,,,,v1.0-agreed
-2026-12-29,2026-12-30T01:00Z,Alcorn State at Vanderbilt,total,Under 166.5,166.5,-106.0,paper,standard,166.5,0.0,,,,v1.0-agreed
-2026-12-29,2026-12-30T01:00Z,Illinois State at Evansville,spread,Evansville +6.5,6.5,-106.0,B,standard,7.5,-1.0,,,,v1.0-agreed
+2026-12-29,2026-12-29T23:30Z,Columbia at UAlbany,spread,Columbia -7.5,-7.5,-106.0,B,standard,-7.5,0.0,80-75,L,-1.0,v1.0-agreed
+2026-12-29,2026-12-30T01:00Z,Alcorn State at Vanderbilt,total,Under 166.5,166.5,-106.0,paper,standard,166.5,0.0,71-106,L,-1.0,v1.0-agreed
+2026-12-29,2026-12-30T01:00Z,Illinois State at Evansville,spread,Evansville +6.5,6.5,-106.0,B,standard,6.5,0.0,82-59,L,-1.0,v1.0-agreed
+2026-12-29,2026-12-30T00:00Z,Quinnipiac at Rider,spread,Rider +6.5,6.5,-106.0,B,standard,6.5,0.0,70-61,L,-1.0,v1.0-agreed
+2026-12-29,2026-12-30T01:30Z,South Dakota at Iowa,total,Over 133.5,133.5,-111.0,paper,standard,133.5,0.0,45-72,L,-1.0,v1.0-agreed
+2026-12-29,2026-12-30T02:00Z,Pacific at Utah State,total,Under 154.5,154.5,-106.0,paper,standard,155.5,-1.0,53-81,W,0.943,v1.0-agreed
+2026-12-29,2026-12-30T00:00Z,Fairleigh Dickinson at Villanova,total,Under 146.5,146.5,-106.0,paper,standard,146.5,0.0,59-78,W,0.943,v1.0-agreed
+2026-12-30,2026-12-30T19:00Z,Temple at Rice,spread,Rice +1.5,1.5,-107.0,B,standard,,,,,,v1.0-agreed
+2026-12-30,2026-12-30T23:00Z,Akron at Massachusetts,total,Under 151.5,151.5,-108.0,paper,standard,,,,,,v1.0-agreed
+2026-12-30,2026-12-31T00:30Z,Tulane at UAB,total,Over 149.5,149.5,-106.0,paper,standard,,,,,,v1.0-agreed

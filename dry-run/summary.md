@@ -2,16 +2,16 @@
 
 | group | picks | record | win_pct | units | roi | avg_clv | beat_close_pct |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| All picks | 25 | 10-15-0 | 0.4 | -5.76 | -0.23 | 0.22 | 0.261 |
+| All picks | 32 | 12-20-0 | 0.375 | -8.87 | -0.277 | 0.13 | 0.2 |
 | Spreads A | 1 | 0-1-0 | 0.0 | -1.0 | -1.0 |  |  |
-| Spreads B | 14 | 7-7-0 | 0.5 | -0.49 | -0.035 | -0.21 | 0.143 |
-| Totals (paper) | 10 | 3-7-0 | 0.3 | -4.27 | -0.427 | 0.89 | 0.444 |
+| Spreads B | 17 | 7-10-0 | 0.412 | -3.49 | -0.205 | -0.18 | 0.118 |
+| Totals (paper) | 14 | 5-9-0 | 0.357 | -4.39 | -0.313 | 0.54 | 0.308 |
 
 ## Calibration (all projected games, against DraftKings closing lines)
 
-- Games: 230
-- Spread blend weight the data supports: 0.299 over 230 games (config 0.15 high-major / 0.25 other); residual SD 12.2 (config 11)
-- Total blend weight the data supports: -0.268 over 230 games (config 0.20); residual SD 16.23 (config 17)
+- Games: 285
+- Spread blend weight the data supports: 0.22 over 285 games (config 0.15 high-major / 0.25 other); residual SD 12.33 (config 11)
+- Total blend weight the data supports: -0.517 over 285 games (config 0.20); residual SD 16.42 (config 17)
 - Weights need 30+ games to show and several hundred before they should change the config.
 
 ## Own model (v2) lab
