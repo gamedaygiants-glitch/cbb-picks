@@ -31,6 +31,11 @@ date,tip_utc,matchup,market,pick,line,price,tier,news_check,close_line,clv,final
 2026-12-29,2026-12-30T01:30Z,South Dakota at Iowa,total,Over 133.5,133.5,-111.0,paper,standard,133.5,0.0,45-72,L,-1.0,v1.0-agreed
 2026-12-29,2026-12-30T02:00Z,Pacific at Utah State,total,Under 154.5,154.5,-106.0,paper,standard,155.5,-1.0,53-81,W,0.943,v1.0-agreed
 2026-12-29,2026-12-30T00:00Z,Fairleigh Dickinson at Villanova,total,Under 146.5,146.5,-106.0,paper,standard,146.5,0.0,59-78,W,0.943,v1.0-agreed
-2026-12-30,2026-12-30T19:00Z,Temple at Rice,spread,Rice +1.5,1.5,-107.0,B,standard,,,,,,v1.0-agreed
-2026-12-30,2026-12-30T23:00Z,Akron at Massachusetts,total,Under 151.5,151.5,-108.0,paper,standard,,,,,,v1.0-agreed
-2026-12-30,2026-12-31T00:30Z,Tulane at UAB,total,Over 149.5,149.5,-106.0,paper,standard,,,,,,v1.0-agreed
+2026-12-30,2026-12-30T19:00Z,Temple at Rice,spread,Rice +1.5,1.5,-107.0,B,standard,,,59-60,W,0.935,v1.0-agreed
+2026-12-30,2026-12-30T23:00Z,Akron at Massachusetts,total,Under 151.5,151.5,-108.0,paper,standard,155.5,-4.0,81-70,W,0.926,v1.0-agreed
+2026-12-30,2026-12-31T00:30Z,Tulane at UAB,total,Over 149.5,149.5,-106.0,paper,standard,150.5,1.0,81-80,W,0.943,v1.0-agreed
+2026-12-30,2026-12-31T00:00Z,Richmond at George Mason,spread,Richmond +8.5,8.5,-104.0,B,standard,8.5,0.0,74-87,L,-1.0,v1.0-agreed
+2026-12-30,2026-12-31T02:00Z,Lindenwood at SIU Edwardsville,total,Under 138.5,138.5,-104.0,paper,standard,138.5,0.0,62-74,W,0.962,v1.0-agreed
+2026-12-30,2026-12-31T02:30Z,East Carolina at Memphis,spread,Memphis -17.5,-17.5,-105.0,B,standard,-17.5,0.0,73-89,L,-1.0,v1.0-agreed
+2026-12-31,2026-12-31T19:00Z,Arkansas State at James Madison,spread,James Madison -3.5,-3.5,-102.0,B,standard,,,,,,v1.0-agreed
+2026-12-31,2027-01-01T00:00Z,UConn at Butler,total,Over 144.5,144.5,-105.0,paper,standard,,,,,,v1.0-agreed
