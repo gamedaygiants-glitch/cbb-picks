@@ -1,3 +1,11 @@
 date,tip_utc,matchup,market,pick,line,price,tier,news_check,book,flagged_at_utc,model
-2027-01-01,2027-01-01T19:00Z,Canisius at Marist,spread,Canisius +12.5,12.5,-106.0,B,standard,DraftKings,2027-01-01T13:48:19+00:00,v1.0-agreed
-2027-01-01,2027-01-01T20:00Z,Iona at Siena,total,Under 165.5,165.5,-107.0,paper,standard,DraftKings,2027-01-01T13:48:19+00:00,v1.0-agreed
+2027-01-02,2027-01-02T18:00Z,Chattanooga at The Citadel,spread,The Citadel +6.5,6.5,-106.0,B,standard,DraftKings,2027-01-02T13:48:15+00:00,v1.0-agreed
+2027-01-02,2027-01-02T19:00Z,Providence at DePaul,total,Under 140.5,140.5,-106.0,paper,standard,DraftKings,2027-01-02T13:48:15+00:00,v1.0-agreed
+2027-01-02,2027-01-02T19:00Z,Wagner at Stonehill,spread,Stonehill -1.5,-1.5,-107.0,B,standard,DraftKings,2027-01-02T13:48:15+00:00,v1.0-agreed
+2027-01-02,2027-01-02T19:00Z,Vermont at Binghamton,spread,Binghamton +8.5,8.5,-110.0,A,required,DraftKings,2027-01-02T13:48:15+00:00,v1.0-agreed
+2027-01-02,2027-01-02T21:30Z,George Mason at Rhode Island,spread,Rhode Island +4.5,4.5,-103.0,A,standard,DraftKings,2027-01-02T13:48:15+00:00,v1.0-agreed
+2027-01-02,2027-01-02T21:30Z,SIU Edwardsville at Western Illinois,total,Under 132.5,132.5,-111.0,paper,standard,DraftKings,2027-01-02T13:48:15+00:00,v1.0-agreed
+2027-01-02,2027-01-02T22:30Z,SE Louisiana at Stephen F. Austin,spread,SE Louisiana +11.5,11.5,-104.0,B,standard,DraftKings,2027-01-02T13:48:15+00:00,v1.0-agreed
+2027-01-02,2027-01-02T23:00Z,Delaware at Liberty,spread,Delaware +9.5,9.5,-105.0,A,required,DraftKings,2027-01-02T13:48:15+00:00,v1.0-agreed
+2027-01-02,2027-01-03T01:00Z,Florida Gulf Coast at Little Rock,spread,Florida Gulf Coast +2.5,2.5,-105.0,B,standard,DraftKings,2027-01-02T13:48:15+00:00,v1.0-agreed
+2027-01-02,2027-01-03T01:00Z,New Mexico at UTEP,spread,UTEP +11.5,11.5,-115.0,B,required,DraftKings,2027-01-02T13:48:15+00:00,v1.0-agreed
